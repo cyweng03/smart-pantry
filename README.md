@@ -1,6 +1,12 @@
-# Welcome to your Expo app 👋
+# Welcome to Smart Pantry 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+
+SmartPantry is a mobile application designed to reduce food waste and help users make the most of their groceries. The app streamlines pantry management by allowing users to scan grocery receipts, automatically logging purchased items and their expiration dates into a digital inventory.
+
+SmartPantry actively monitors this inventory and sends timely reminders when items are nearing expiration, ensuring users can consume food before it spoils. As a secondary feature, the app suggests personalized recipes based on the ingredients users already have, encouraging creativity in meal preparation while minimizing waste.
+
+By combining receipt scanning, expiration tracking, and intelligent recipe recommendations, SmartPantry empowers users to save money, reduce food waste, and make everyday cooking more efficient and sustainable.
 
 ## Get started
 
